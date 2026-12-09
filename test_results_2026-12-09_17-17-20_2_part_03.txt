@@ -1,0 +1,250 @@
+﻿    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.005225s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.060045s  status=FAIL
+  Target: [🇬🇧] UK.DO-01 (DigitalOcean)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.006016s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.016385s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.067952s  status=FAIL
+  Target: [🇬🇧] UK.DO-02 (DigitalOcean)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.006252s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.016671s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.065055s  status=FAIL
+  Target: [🇨🇦] CA.FST-01 (Fastly)
+    HTTP: code=400  up=64 KB  down=0.4 KB  time=0.389354s  status=OK
+    TLS1.2: code=400  up=64 KB  down=0.4 KB  time=1.422395s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.0543s  status=FAIL
+  Target: [🇺🇸] US.FST-01 (Fastly)
+    HTTP: code=406  up=64 KB  down=0 KB  time=1.289649s  status=OK
+    TLS1.2: code=406  up=64 KB  down=0 KB  time=0.639011s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.089157s  status=FAIL
+  Target: [🇺🇸] US.FTBVM-01 (FT/BuyVM)
+    HTTP: code=200  up=64 KB  down=0 KB  time=3.526768s  status=OK
+    TLS1.2: code=200  up=64 KB  down=0 KB  time=1.218388s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.17991s  status=FAIL
+  Target: [🇺🇸] US.FTBVM-02 (FT/BuyVM)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.001757s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.01232s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=3.004054s  status=FAIL
+  Target: [🇱🇺] LU.GCORE-01 (Gcore)
+    HTTP: code=405  up=64 KB  down=0.1 KB  time=1.16227s  status=OK
+    TLS1.2: code=405  up=64 KB  down=0.1 KB  time=0.184614s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.031164s  status=FAIL
+  Target: [🇺🇸] US.GC-01 (Google Cloud)
+    HTTP: code=400  up=64 KB  down=0.2 KB  time=1.241648s  status=OK
+    TLS1.2: code=400  up=64 KB  down=0.2 KB  time=0.219889s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.03882s  status=FAIL
+  Target: [🇺🇸] US.GC-02 (Google Cloud)
+    HTTP: code=404  up=64 KB  down=0.8 KB  time=1.530052s  status=OK
+    TLS1.2: code=404  up=64 KB  down=0.8 KB  time=0.381504s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.035405s  status=FAIL
+  Target: [🇩🇪] DE.HE-01 (Hetzner)
+    HTTP: code=200  up=64 KB  down=0.3 KB  time=1.453315s  status=OK
+    TLS1.2: code=200  up=64 KB  down=0.3 KB  time=0.35732s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.056305s  status=FAIL
+  Target: [🇩🇪] DE.HE-02 (Hetzner)
+    HTTP: code=200  up=64 KB  down=1.1 KB  time=1.31024s  status=OK
+    TLS1.2: code=200  up=64 KB  down=1.1 KB  time=0.32548s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.063048s  status=FAIL
+  Target: [🇫🇮] FI.HE-01 (Hetzner)
+    HTTP: code=403  up=64 KB  down=5.5 KB  time=0.176084s  status=OK
+    TLS1.2: code=403  up=64 KB  down=5.5 KB  time=0.179558s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.032708s  status=FAIL
+  Target: [🇫🇮] FI.HE-02 (Hetzner)
+    HTTP: code=405  up=64 KB  down=1 KB  time=0.329536s  status=OK
+    TLS1.2: code=405  up=64 KB  down=1 KB  time=0.326113s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.058247s  status=FAIL
+  Target: [🇫🇮] FI.HE-03 (Hetzner)
+    HTTP: code=403  up=64 KB  down=0.1 KB  time=0.232813s  status=OK
+    TLS1.2: code=403  up=64 KB  down=0.1 KB  time=0.243451s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.049962s  status=FAIL
+  Target: [🇺🇸] US.MBCOM-01 (Melbicom)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.012195s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.002152s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=3.008752s  status=FAIL
+  Target: [🇳🇱] NL.MS-01 (Microsoft/Azure)
+    HTTP: code=405  up=64 KB  down=0.1 KB  time=0.311264s  status=OK
+    TLS1.2: code=405  up=64 KB  down=0.1 KB  time=0.313384s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.059025s  status=FAIL
+  Target: [🇪🇸] ES.OR-01 (Oracle)
+    HTTP: code=404  up=64 KB  down=0.7 KB  time=0.450172s  status=OK
+    TLS1.2: code=404  up=64 KB  down=0.7 KB  time=0.43758s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.087015s  status=FAIL
+  Target: [🇸🇬] SG.OR-01 (Oracle)
+    HTTP: code=409  up=64 KB  down=0.1 KB  time=1.215797s  status=OK
+    TLS1.2: code=409  up=64 KB  down=0.1 KB  time=1.188559s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.203972s  status=FAIL
+  Target: [🇫🇷] FR.OVH-01 (OVH)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.001387s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.002668s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.056881s  status=FAIL
+  Target: [🇫🇷] FR.OVH-02 (OVH)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.009782s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.001826s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.07537s  status=FAIL
+  Target: [🇳🇱] NL.SW-01 (Scaleway)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.004482s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.002916s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.068409s  status=FAIL
+  Target: [🇩🇪] DE.VLTR-01 (Vultr)
+    HTTP: code=405  up=63.8 KB  down=0.2 KB  time=0.914154s  status=OK
+    TLS1.2: code=405  up=63.8 KB  down=0.2 KB  time=0.903063s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.19918s  status=FAIL
+  Target: [🇺🇸] US.VLTR-01 (Vultr)
+    HTTP: code=405  up=64 KB  down=1 KB  time=0.777074s  status=OK
+    TLS1.2: code=405  up=64 KB  down=1 KB  time=0.79876s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.118981s  status=FAIL
+
+Config: general (ALT5).bat (Type: dpi)
+  Target: [🧠] US.GH-HPRN (Self check)
+    HTTP: code=405  up=64 KB  down=0.1 KB  time=0.226218s  status=OK
+    TLS1.2: code=405  up=64 KB  down=0.1 KB  time=0.20867s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.048728s  status=FAIL
+  Target: [🇵🇱] PL.AKM-01 (Akamai)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.012123s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.012544s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.041022s  status=FAIL
+  Target: [🇸🇪] SE.AKM-01 (Akamai)
+    HTTP: code=403  up=64 KB  down=0.4 KB  time=0.142837s  status=OK
+    TLS1.2: code=403  up=64 KB  down=0.4 KB  time=0.139125s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.038009s  status=FAIL
+  Target: [🇩🇪] DE.AWS-01 (AWS)
+    HTTP: code=301  up=64 KB  down=0 KB  time=0.253774s  status=OK
+    TLS1.2: code=301  up=64 KB  down=0 KB  time=0.244465s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.055056s  status=FAIL
+  Target: [🇺🇸] US.AWS-01 (AWS)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.004168s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.014853s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.034791s  status=FAIL
+  Target: [🇺🇸] US.CDN77-01 (CDN77)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.010423s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.014215s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.011724s  status=FAIL
+  Target: [🇨🇦] CA.CF-01 (Cloudflare)
+    HTTP: code=403  up=64 KB  down=90.6 KB  time=0.211867s  status=OK
+    TLS1.2: code=403  up=64 KB  down=90.6 KB  time=0.217898s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.037042s  status=FAIL
+  Target: [🇨🇦] CA.CF-02 (Cloudflare)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.005238s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.013904s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.032865s  status=FAIL
+  Target: [🇺🇸] US.CF-01 (Cloudflare)
+    HTTP: code=400  up=64 KB  down=0 KB  time=0.296909s  status=OK
+    TLS1.2: code=400  up=64 KB  down=0 KB  time=0.116433s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.012509s  status=FAIL
+  Target: [🇺🇸] US.CF-02 (Cloudflare)
+    HTTP: code=403  up=64 KB  down=90.6 KB  time=0.214911s  status=OK
+    TLS1.2: code=403  up=64 KB  down=90.6 KB  time=0.310181s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.030199s  status=FAIL
+  Target: [🇫🇷] FR.CNTB-01 (Contabo)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.012813s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.013212s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=3.014394s  status=FAIL
+  Target: [🇫🇷] FR.CNTB-02 (Contabo)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.009007s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.015441s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.059082s  status=FAIL
+  Target: [🇩🇪] DE.DO-01 (DigitalOcean)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.008367s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.012011s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.054919s  status=FAIL
+  Target: [🇬🇧] UK.DO-01 (DigitalOcean)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.011575s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.012518s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.065811s  status=FAIL
+  Target: [🇬🇧] UK.DO-02 (DigitalOcean)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.015694s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.011808s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.069452s  status=FAIL
+  Target: [🇨🇦] CA.FST-01 (Fastly)
+    HTTP: code=400  up=64 KB  down=0.4 KB  time=0.36057s  status=OK
+    TLS1.2: code=400  up=64 KB  down=0.3 KB  time=0.368963s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.041802s  status=FAIL
+  Target: [🇺🇸] US.FST-01 (Fastly)
+    HTTP: code=406  up=64 KB  down=0 KB  time=0.667999s  status=OK
+    TLS1.2: code=406  up=64 KB  down=0 KB  time=0.600101s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.048188s  status=FAIL
+  Target: [🇺🇸] US.FTBVM-01 (FT/BuyVM)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.003279s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.000532s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.178417s  status=FAIL
+  Target: [🇺🇸] US.FTBVM-02 (FT/BuyVM)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.00499s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.011653s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=3.005704s  status=FAIL
+  Target: [🇱🇺] LU.GCORE-01 (Gcore)
+    HTTP: code=405  up=64 KB  down=0.1 KB  time=0.170437s  status=OK
+    TLS1.2: code=405  up=64 KB  down=0.1 KB  time=0.174215s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.028686s  status=FAIL
+  Target: [🇺🇸] US.GC-01 (Google Cloud)
+    HTTP: code=400  up=64 KB  down=0.2 KB  time=0.201165s  status=OK
+    TLS1.2: code=400  up=64 KB  down=0.2 KB  time=0.203123s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.036322s  status=FAIL
+  Target: [🇺🇸] US.GC-02 (Google Cloud)
+    HTTP: code=404  up=64 KB  down=0.8 KB  time=0.364397s  status=OK
+    TLS1.2: code=404  up=64 KB  down=0.8 KB  time=0.529141s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.035735s  status=FAIL
+  Target: [🇩🇪] DE.HE-01 (Hetzner)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.014865s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.007814s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.054778s  status=FAIL
+  Target: [🇩🇪] DE.HE-02 (Hetzner)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.015343s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.006543s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.056537s  status=FAIL
+  Target: [🇫🇮] FI.HE-01 (Hetzner)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.002763s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.007548s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.031886s  status=FAIL
+  Target: [🇫🇮] FI.HE-02 (Hetzner)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.015113s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.007445s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.060284s  status=FAIL
+  Target: [🇫🇮] FI.HE-03 (Hetzner)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.003703s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.00963s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.053724s  status=FAIL
+  Target: [🇺🇸] US.MBCOM-01 (Melbicom)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.00798s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.013938s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=3.015957s  status=FAIL
+  Target: [🇳🇱] NL.MS-01 (Microsoft/Azure)
+    HTTP: code=405  up=64 KB  down=0.1 KB  time=0.296865s  status=OK
+    TLS1.2: code=405  up=64 KB  down=0.1 KB  time=0.301275s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.059132s  status=FAIL
+  Target: [🇪🇸] ES.OR-01 (Oracle)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.012632s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.001745s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.088824s  status=FAIL
+  Target: [🇸🇬] SG.OR-01 (Oracle)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.007678s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.010744s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.201737s  status=FAIL
+  Target: [🇫🇷] FR.OVH-01 (OVH)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.010454s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.001919s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.063108s  status=FAIL
+  Target: [🇫🇷] FR.OVH-02 (OVH)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.014275s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.00318s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.071348s  status=FAIL
+  Target: [🇳🇱] NL.SW-01 (Scaleway)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.008525s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.004192s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.065222s  status=FAIL
+  Target: [🇩🇪] DE.VLTR-01 (Vultr)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.00219s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.002951s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.200995s  status=FAIL
+  Target: [🇺🇸] US.VLTR-01 (Vultr)
+    HTTP: code=000  up=63.8 KB  down=0 KB  time=5.011871s  status=LIKELY_BLOCKED
+    TLS1.2: code=000  up=63.8 KB  down=0 KB  time=5.001877s  status=LIKELY_BLOCKED
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.12559s  status=FAIL
+
+Config: general (ALT6).bat (Type: dpi)
+  Target: [🧠] US.GH-HPRN (Self check)
+    HTTP: code=405  up=64 KB  down=0.1 KB  time=0.241959s  status=OK
+    TLS1.2: code=405  up=64 KB  down=0.1 KB  time=0.23677s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.048403s  status=FAIL
+  Target: [🇵🇱] PL.AKM-01 (Akamai)
+    HTTP: code=403  up=64 KB  down=0.4 KB  time=0.172726s  status=OK
+    TLS1.2: code=403  up=64 KB  down=0.4 KB  time=0.160633s  status=OK
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.036064s  status=FAIL

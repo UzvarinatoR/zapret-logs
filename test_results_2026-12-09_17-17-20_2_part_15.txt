@@ -1,0 +1,41 @@
+﻿    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.002998s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.080556s  status=FAIL
+  Target: [🇳🇱] NL.SW-01 (Scaleway)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.012003s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.009523s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.071882s  status=FAIL
+  Target: [🇩🇪] DE.VLTR-01 (Vultr)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.002183s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.01065s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.191096s  status=FAIL
+  Target: [🇺🇸] US.VLTR-01 (Vultr)
+    HTTP: code=000  up=0 KB  down=0 KB  time=3.016507s  status=FAIL
+    TLS1.2: code=000  up=0 KB  down=0 KB  time=3.016652s  status=FAIL
+    TLS1.3: code=000  up=0 KB  down=0 KB  time=0.125967s  status=FAIL
+
+=== ANALYTICS ===
+general (ALT).bat                : OK:  63, FAIL:  45, UNSUP:   0, BLOCKED:   0
+general (ALT2).bat               : OK:  20, FAIL:  56, UNSUP:   0, BLOCKED:  32
+general (ALT3).bat               : OK:  38, FAIL:  66, UNSUP:   0, BLOCKED:   4
+general (ALT4).bat               : OK:  54, FAIL:  54, UNSUP:   0, BLOCKED:   0
+general (ALT5).bat               : OK:  24, FAIL:  54, UNSUP:   0, BLOCKED:  30
+general (ALT6).bat               : OK:  38, FAIL:  66, UNSUP:   0, BLOCKED:   4
+general (ALT7).bat               : OK:  15, FAIL:  74, UNSUP:   0, BLOCKED:  19
+general (ALT8).bat               : OK:  38, FAIL:  66, UNSUP:   0, BLOCKED:   4
+general (ALT9).bat               : OK:  24, FAIL:  57, UNSUP:   0, BLOCKED:  27
+general (ALT10).bat              : OK:  46, FAIL:  62, UNSUP:   0, BLOCKED:   0
+general (ALT11).bat              : OK:  46, FAIL:  62, UNSUP:   0, BLOCKED:   0
+general (ALT12).bat              : OK:  46, FAIL:  62, UNSUP:   0, BLOCKED:   0
+general (ALT13).bat              : OK:  38, FAIL:  70, UNSUP:   0, BLOCKED:   0
+general (ALT14).bat              : OK:  46, FAIL:  62, UNSUP:   0, BLOCKED:   0
+general (EXP).bat                : OK:  40, FAIL:  54, UNSUP:   0, BLOCKED:  14
+general (FAKE TLS AUTO ALT).bat  : OK:  38, FAIL:  70, UNSUP:   0, BLOCKED:   0
+general (FAKE TLS AUTO ALT2).bat : OK:  38, FAIL:  67, UNSUP:   0, BLOCKED:   3
+general (FAKE TLS AUTO ALT3).bat : OK:  20, FAIL:  88, UNSUP:   0, BLOCKED:   0
+general (FAKE TLS AUTO ALT4).bat : OK:  20, FAIL:  88, UNSUP:   0, BLOCKED:   0
+general (FAKE TLS AUTO).bat      : OK:  20, FAIL:  88, UNSUP:   0, BLOCKED:   0
+general (SIMPLE FAKE ALT).bat    : OK:  34, FAIL:  74, UNSUP:   0, BLOCKED:   0
+general (SIMPLE FAKE ALT2).bat   : OK:  46, FAIL:  62, UNSUP:   0, BLOCKED:   0
+general (SIMPLE FAKE).bat        : OK:  38, FAIL:  66, UNSUP:   0, BLOCKED:   4
+general.bat                      : OK:  38, FAIL:  66, UNSUP:   0, BLOCKED:   4
+Best strategy
